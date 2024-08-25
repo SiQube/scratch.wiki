@@ -1,2 +1,3 @@
 - refactor archives_test.py (test_extract_archive_destination_path_None)
 - refactor has_precomputed_event_files via _decompress
+- tqdm to extract_archive if loop is merged?
