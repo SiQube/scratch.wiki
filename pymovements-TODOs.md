@@ -2,3 +2,4 @@
 - refactor has_precomputed_event_files via _decompress
 - tqdm to extract_archive if loop is merged?
 - remove `custom_read_kwargs` from load_gaze_file (its in (dataset)definition)
+- refactor type annotation dict[str, stuff] in dataset definition to Literal['gaze', 'precomputed_events', ...]
