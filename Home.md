@@ -10,3 +10,8 @@ Welcome to the scratch wiki!
 - https://www.cfilt.iitb.ac.in/cognitive-nlp/
 - https://osf.io/wrvj3/
 - https://mmlabthusz.github.io/
+- https://osf.io/sjefs/
+- https://blclab.org/reading-brain/
+- https://github.com/hint-lab/doctrack
+- https://aclanthology.org/2024.lrec-main.84.pdf
+- https://osf.io/3527a/
