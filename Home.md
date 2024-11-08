@@ -15,3 +15,4 @@ Welcome to the scratch wiki!
 - https://github.com/hint-lab/doctrack
 - https://aclanthology.org/2024.lrec-main.84.pdf
 - https://osf.io/3527a/
+- https://ojs.aaai.org/index.php/AAAI/article/view/11159
