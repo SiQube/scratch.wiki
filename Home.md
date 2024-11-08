@@ -16,4 +16,5 @@ Welcome to the scratch wiki!
 - https://aclanthology.org/2024.lrec-main.84.pdf
 - https://osf.io/3527a/
 - https://ojs.aaai.org/index.php/AAAI/article/view/11159
+- https://expsy.ugent.be/downloads/geco/
 - https://data.ru.nl/collections/ru/cls/eeg_et_sentence_reading_dsc_556
