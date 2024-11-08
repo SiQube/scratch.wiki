@@ -9,3 +9,4 @@ Welcome to the scratch wiki!
 - refactor type annotation dict[str, stuff] in dataset definition to Literal['gaze', 'precomputed_events', ...]
 - https://www.cfilt.iitb.ac.in/cognitive-nlp/
 - https://osf.io/wrvj3/
+- https://mmlabthusz.github.io/
