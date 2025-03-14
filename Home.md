@@ -18,3 +18,4 @@ Welcome to the scratch wiki!
 - https://ojs.aaai.org/index.php/AAAI/article/view/11159
 - https://expsy.ugent.be/downloads/geco/
 - https://data.ru.nl/collections/ru/cls/eeg_et_sentence_reading_dsc_556
+- https://arxiv.org/pdf/2309.12574
