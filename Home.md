@@ -19,3 +19,4 @@ Welcome to the scratch wiki!
 - https://expsy.ugent.be/downloads/geco/
 - https://data.ru.nl/collections/ru/cls/eeg_et_sentence_reading_dsc_556
 - https://arxiv.org/pdf/2309.12574
+- https://arxiv.org/pdf/2310.13018
