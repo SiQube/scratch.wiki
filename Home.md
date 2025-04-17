@@ -16,3 +16,5 @@
 - https://expsy.ugent.be/downloads/geco/
 - https://arxiv.org/pdf/2309.12574
 - https://arxiv.org/pdf/2310.13018
+- https://www.nature.com/articles/s41597-023-02813-9
+- https://github.com/MMLabTHUSZ/ADEGBTS/tree/master/articles
