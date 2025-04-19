@@ -22,7 +22,7 @@
 - https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2YvcyFBcjRUY2Fhd1dQc3NxbXUtMHZKNDV2WVIzT0h3&id=2CFB58B0A67113BE%215483&cid=2CFB58B0A67113BE
   - https://github.com/Ningreka/EV-Eye?tab=readme-ov-file
 - https://figshare.com/collections/Screening_for_Dyslexia_Using_Eye_Tracking_During_Reading/3521379
-  - ```bibtex
+```bibtex
 @article{article,
 author = {Nilsson, Mattias and Öqvist Seimyr, Gustaf and Ygge, Jan and Pansell, Tony and Rydberg, Agneta and Jacobson, Christer},
 year = {2016},
