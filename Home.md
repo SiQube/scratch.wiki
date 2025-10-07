@@ -36,3 +36,6 @@ doi = {10.1371/journal.pone.0165508}
 ```
 
 - https://github.com/CN-Eyetk/MCFIX
+
+# copco-processing
+- [ ] https://github.com/norahollenstein/copco-processing/blob/main/aois/rename_aois.py
